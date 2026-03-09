@@ -1,0 +1,143 @@
+@font-face {
+    font-family: 'Windows 95';
+    src: url('/fonts/w-95-sans-serif.woff2') format('woff2'),
+        url('/fonts/w-95-sans-serif.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+
+html, 
+body {
+    height: 100%;
+    overflow: hidden;
+    font-family: "Windows 95", sans-serif;
+    font-size: small;
+}
+
+body {
+    background: #00807F;
+    perspective: 340px;
+    
+}
+
+.window {
+    background-color: #bfb8bf;
+    border-style: outset;
+    padding: 2em;
+}
+
+.text {
+    text-align: center;
+    width: 100%;
+}
+
+.large {
+    font-size: 2em;
+}
+
+.small {
+    font-size: 1em;
+}
+
+.page {
+    height: 100%;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    flex-flow: row wrap;
+    align-content: center;
+    display: flex;
+    z-index: 100;
+}
+
+.image {
+    width: 25%;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+}
+
+.rounded {
+    width: 160px;
+    height: 160px;
+    position: relative;
+    object-fit: cover;
+    overflow: hidden;
+    border: 6px solid red;
+    border-radius: 50%;
+}
+
+.link {
+    text-align: center;
+    width: 100%; 
+    margin-top: 1em;
+    display: block; 
+}
+
+@keyframes squiggle-vision {
+    0% { filter: url('#squiggly-0'); }
+  
+    25% { filter: url('#squiggly-1'); }
+  
+    50% { filter: url('#squiggly-2'); }
+  
+    75% { filter: url('#squiggly-3'); }
+  
+    100% { filter: url('#squiggly-4'); }
+}
+  
+.squiggle {
+    animation-name: squiggle-vision; 
+    animation-duration: 0.34s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+   
+    vertical-align: middle;
+    outline: none;
+    line-height: 1;
+}     
+
+#arrow {
+    position: relative;
+    width: 15%;
+    top: 7px;
+    left: 144px;
+    z-index: 1;
+    margin-top: -40px;
+    margin-bottom: -25px;
+}
+
+.ad {
+    margin: 0; 
+    padding: 0; 
+    width: 675px;
+    height: 128px; 
+    top: 80%;
+    background: #000; 
+    color: #FFF; 
+    position: absolute; 
+    overflow: hidden;
+}
+
+#watermark { 
+    position: absolute; 
+    top: 0; 
+    right: 0; 
+    z-index: 10;
+}
+
+#watermark:hover { 
+    cursor: auto; 
+    cursor: url('/img/ad/troll.png'), auto; 
+}
+
+@keyframes fade-in { 
+    0% { opacity: 0.0; } 
+    100% { opacity: 1.0; } 
+}
+
+#contents { 
+    width: 100%; 
+    height: 100%; 
+    animation: fade-in 1s;
+}
